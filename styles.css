@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+body {
+  /* border: 2px solid green; */
+  font-family: 'Open-Sans', sans-serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+#main {
+  /* border: 2px solid yellow; */
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-top: 4rem;
+}
+
+
+
+.heading h1 {
+  font-family: "Open-Sans", sans-serif;
+  
+  margin: 0;
+}
+
+.heading p {
+  font-family: "Open-Sans", sans-serif;
+  margin: 0;
+}
+
+figcaption {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+}
+
+h2 {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+#tribute-info {
+  
+}
+
+.artikel li {
+  margin-bottom: 1rem;
+  margin-right: 1.3rem;
+}
+
+#tribute-link-container {
+  font-weight: 500;
+  text-align: center;
+  font-size: 0.9rem;
+  text-align: justify;
+  margin: auto 0.9rem;
+  margin-bottom: 1rem;
+  margin-top: 1.5rem;
+}
+
+footer {
+  font-weight: 600;
+  text-align: center;
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+  background-color: rgba(0,0,0 0.3);
+}
+
+.copyright {
+  margin: auto 6rem;
+}
